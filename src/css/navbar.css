@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+i {
+    cursor: pointer;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid grey;
+    padding: 1rem;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  border-radius: 25px;
+  padding: 5px 15px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  padding: 7px 230px;
+}
+
+
+.nav-right{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.nav-right i{
+    margin: 10px;
+}

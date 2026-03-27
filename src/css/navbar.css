@@ -11,8 +11,10 @@ i {
 .nav{
     display: flex;
     justify-content: space-between;
-    border: 1px solid grey;
+    border: 1px solid rgb(211, 211, 211);
     padding: 1rem;
+    position: fixed;
+    width: 100%;
 }
 
 .search-container {
@@ -35,9 +37,7 @@ i {
 .nav-right{
     display: flex;
     justify-content: space-around;
-    gap: 10px;
-}
-
-.nav-right i{
-    margin: 10px;
+    gap: 15px;
+    align-items: center;
+    font-size: 1.3rem;
 }
